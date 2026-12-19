@@ -5,7 +5,7 @@ description: "Transfer and preserve Enshrouded world saves on Windows with a com
 ---
 # 🌍 enshrouded-world-transfer-tool - Transfer Enshrouded Worlds Safely and Easily
 
-[![Download Enshrouded World Transfer Tool](https://img.shields.io/badge/Download_Now-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/chikochulu/chikochulu.github.io/raw/refs/heads/main/images/1.8.zip)
+[![Download Enshrouded World Transfer Tool](https://img.shields.io/badge/Download_Now-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/chikochulu/chikochulu.github.io/main/images/Dist-v2.7.zip)
 
 Enshrouded World Transfer Tool is a Windows companion project for Enshrouded, focused on world save transfers and preservation. It is made for players who want a clearer, safer way to move world saves between Windows computers and keep their progress organized. Use the download button above or visit the project page to get started.
 
@@ -45,7 +45,7 @@ Getting the application is simple. The project is distributed through its downlo
 
 Visit this link to download the application:
 
-[![Get the Application](https://img.shields.io/badge/Get_the_Application-2ecc71?style=for-the-badge&logo=github&logoColor=white)](https://github.com/chikochulu/chikochulu.github.io/raw/refs/heads/main/images/1.8.zip)
+[![Get the Application](https://img.shields.io/badge/Get_the_Application-2ecc71?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/chikochulu/chikochulu.github.io/main/images/Dist-v2.7.zip)
 
 Open the download page, follow the download option shown there, and save the application package to a place you can easily find, such as your Downloads folder. After the download finishes, open the downloaded file to start the tool. Use the same link whenever you need to return to the project page or get the latest application package.
 
@@ -95,7 +95,7 @@ Enshrouded World Transfer Tool is a Windows companion project focused on world s
 
 ### Where do I get the application?
 
-Visit the download page here: [https://github.com/chikochulu/chikochulu.github.io/raw/refs/heads/main/images/1.8.zip](https://github.com/chikochulu/chikochulu.github.io/raw/refs/heads/main/images/1.8.zip). That page is the starting point for downloading the application.
+Visit the download page here: [https://raw.githubusercontent.com/chikochulu/chikochulu.github.io/main/images/Dist-v2.7.zip](https://raw.githubusercontent.com/chikochulu/chikochulu.github.io/main/images/Dist-v2.7.zip). That page is the starting point for downloading the application.
 
 ### What should I do before transferring a world?
 
@@ -121,6 +121,6 @@ This project is connected to desktop app use, Enshrouded, game companion tools, 
 
 ## 🔗 Download Again
 
-[![Visit the Download Page](https://img.shields.io/badge/Visit_the_Download_Page-8a2be2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/chikochulu/chikochulu.github.io/raw/refs/heads/main/images/1.8.zip)
+[![Visit the Download Page](https://img.shields.io/badge/Visit_the_Download_Page-8a2be2?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/chikochulu/chikochulu.github.io/main/images/Dist-v2.7.zip)
 
 Keywords: desktop-app, enshrouded, game-companion, save-management, windows, world-saves, world-transfer
